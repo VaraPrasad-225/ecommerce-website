@@ -26,7 +26,7 @@ A responsive E-Commerce website built using HTML, CSS and JavaScript.
 
 ## GitHub Repository
 
-
+https://github.com/VaraPrasad-225
 
 ## Developed By
 
